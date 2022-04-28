@@ -1,4 +1,3 @@
-# Energy Meter
 The Energy Meter peripheral is a block used for measuring, counting, blocking and allowing energy to flow.
 
 # Functions
